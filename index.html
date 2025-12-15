@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>スナックゆう | 沖縄県那覇市</title>
+    <meta name="description" content="沖縄県那覇市にある「スナックゆう」。おしゃれで落ち着いた空間で、素敵な夜をお過ごしください。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;700&family=Zen+Kaku+Gothic+New:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <h1 class="main-title">スナックゆう</h1>
+            <p class="subtitle">那覇の夜に、安らぎの灯りを。</p>
+        </div>
+        <div class="scroll-down">
+            <span>Scroll</span>
+            <div class="arrow"></div>
+        </div>
+    </header>
+
+    <main>
+        <section class="intro fade-in">
+            <div class="container">
+                <h2 class="section-title">Concept</h2>
+                <p class="text">
+                    沖縄の風を感じながら、<br>
+                    グラスを傾ける贅沢なひととき。<br><br>
+                    「スナックゆう」は、<br>
+                    那覇市の中心にありながら、<br>
+                    都会の喧騒を忘れる大人の隠れ家です。<br><br>
+                    洗練された空間と、<br>
+                    心温まるおもてなしで、<br>
+                    あなたの夜を彩ります。
+                </p>
+            </div>
+        </section>
+
+        <section class="menu fade-in">
+            <div class="container">
+                <h2 class="section-title">Menu</h2>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-image">
+                            <img src="alcohol.png" alt="豊富な種類のお酒">
+                        </div>
+                        <div class="menu-content">
+                            <h3>Free Flow</h3>
+                            <p class="price">3,000円～</p>
+                            <p class="description">
+                                ウィスキー、焼酎、泡盛など、<br>
+                                豊富なラインナップを取り揃えております。<br>
+                                落ち着いた空間で、心ゆくまでお楽しみください。
+                            </p>
+                        </div>
+                    </div>
+                    <div class="menu-item reverse">
+                        <div class="menu-image">
+                            <img src="food.png" alt="美味しい沖縄料理">
+                        </div>
+                        <div class="menu-content">
+                            <h3>Okinawa Cuisine</h3>
+                            <p class="sub-text">提携店より取り寄せ可能</p>
+                            <p class="description">
+                                絶品の沖縄料理もご用意いたします。<br>
+                                ラフテー、ゴーヤチャンプルーなど、<br>
+                                地元の味をスナックでお楽しみいただけます。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="info fade-in">
+            <div class="container glass-card">
+                <h2 class="section-title">Information</h2>
+                <dl class="info-list">
+                    <div class="info-item">
+                        <dt>店名</dt>
+                        <dd>スナックゆう</dd>
+                    </div>
+                    <div class="info-item">
+                        <dt>営業時間</dt>
+                        <dd>18:00 ～ 24:00</dd>
+                    </div>
+                    <div class="info-item">
+                        <dt>住所</dt>
+                        <dd>沖縄県那覇市<br><span class="note">※詳細な場所はお問い合わせください</span></dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="copyright">&copy; Snack Yuu. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Intersection Observer for fade-in animation
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+</body>
+
+</html>
